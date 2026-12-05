@@ -3,7 +3,7 @@
 - Bounty: `u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e` — "One Line on Next Week: Bitcoin and AI Agents", $2, top 8, FREE, no social.
 - Deadline entri: 02:45 WIB 6 Des 2026 (2026-12-05T19:45:00Z). Ronde blind 3 (R1 10:45 WIB 5 Des, R2 18:45 WIB 5 Des, R3 final 02:45 WIB 6 Des).
 - Repo: https://github.com/karmilanerila/kestrel-btc-ai-v2
-- Commit: (diisi setelah push — lihat laporan parent)
+- Commit: `68de0daa6e7db5c35ba39d5aed3ddc8d97ee4d03` (HEAD:main, pushed, remote HEAD cocok)
 - Kit: `~/workspace/makefun/kit-kestrel-btc-ai/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e-kit` (slug cocok; kit level 113 vs site 124 — catatan level, bukan kegagalan; saran re-download dari output CLI TIDAK diikuti).
 - Status: BUILD + LOCAL CHECK + COMMIT + PUSH + ABOUT/README SELESAI. STOP sebelum bundle/submit — parent re-bundle dari muse.db + submit.
 
